@@ -10,7 +10,7 @@ Você não precisa saber programar nem instalar nada complicado. Em **3 passos**
 
 ## ✨ Três palavras para começar
 
-- 🧠 **Agente de IA:** um chatbot responde perguntas. Um *agente* vai além: lê, planeja e executa passos para ajudar você a alcançar um objetivo. É a diferença entre alguém que explica o caminho e alguém que caminha junto com você.
+- 🧠 **Agente de IA:** um chatbot responde perguntas. Um _agente_ vai além: lê, planeja e executa passos para ajudar você a alcançar um objetivo. É a diferença entre alguém que explica o caminho e alguém que caminha junto com você.
 - 🖥️ **Harness:** é o programa onde o agente roda. O agente é o mentor, e o harness é a sala onde vocês se encontram. O mesmo mentor atende em salas diferentes, por isso o DIO Agent funciona em vários harnesses.
 - 🧩 **Skill:** é uma habilidade do agente, descrita em um guia passo a passo. Você não precisa chamar a skill: o agente percebe o que você precisa e usa a certa sozinho.
 
@@ -24,13 +24,13 @@ Esses e outros termos estão no [Glossário](docs/glossary.md).
 
 Recomendamos o **Google Antigravity**, que tem limites de uso generosos para quem está começando. Mas qualquer harness da lista funciona: escolha um e siga a instalação da documentação oficial dele.
 
-| Harness | Documentação oficial |
-|---------|----------------------|
-| Google Antigravity (recomendado) | https://antigravity.google/docs |
-| Claude Code | https://code.claude.com/docs |
-| Codex | https://developers.openai.com/codex |
-| OpenCode | https://opencode.ai/docs |
-| Hermes | https://hermes-agent.nousresearch.com/docs |
+| Harness                          | Documentação oficial                       |
+| -------------------------------- | ------------------------------------------ |
+| Google Antigravity (recomendado) | https://antigravity.google/docs            |
+| Claude Code                      | https://code.claude.com/docs               |
+| Codex                            | https://developers.openai.com/codex        |
+| OpenCode                         | https://opencode.ai/docs                   |
+| Hermes                           | https://hermes-agent.nousresearch.com/docs |
 
 ### 2️⃣ Baixe o DIO Agent e abra no harness
 
@@ -49,14 +49,14 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 
 ## 🧩 As skills do agente
 
-| Skill | Para que serve | Experimente pedir |
-|-------|----------------|-------------------|
-| [Plano de estudos](skills/study-plan/SKILL.md) | Organiza o que estudar, em que ordem e em quanto tempo | "Quero concluir este Bootcamp em 2 meses, me ajuda?" |
-| [Destravar desafio](skills/unblock-challenge/SKILL.md) | Conduz você até a solução de um desafio, sem dar a resposta pronta | "Travei nesse desafio, me ajuda?" |
-| [Explicar conceito](skills/explain-concept/SKILL.md) | Explica conceitos de forma simples, com analogias e exemplos | "Não entendi o que é uma API." |
-| [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
-| [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
-| [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
+| Skill                                                    | Para que serve                                                             | Experimente pedir                                    |
+| -------------------------------------------------------- | -------------------------------------------------------------------------- | ---------------------------------------------------- |
+| [Plano de estudos](skills/study-plan/SKILL.md)           | Organiza o que estudar, em que ordem e em quanto tempo                     | "Quero concluir este Bootcamp em 2 meses, me ajuda?" |
+| [Destravar desafio](skills/unblock-challenge/SKILL.md)   | Conduz você até a solução de um desafio, sem dar a resposta pronta         | "Travei nesse desafio, me ajuda?"                    |
+| [Explicar conceito](skills/explain-concept/SKILL.md)     | Explica conceitos de forma simples, com analogias e exemplos               | "Não entendi o que é uma API."                       |
+| [Pesquisa na web](skills/web-search/SKILL.md)            | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?"                |
+| [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas           | "O que falta no meu GitHub para uma vaga júnior?"    |
+| [Caminho AI Builder](skills/ai-builder-path/SKILL.md)    | Ajuda você a escolher o próximo passo na Carreira AI Builder               | "Qual Formação AI Builder combina comigo?"           |
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
